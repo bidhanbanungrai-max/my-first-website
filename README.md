@@ -14,3 +14,6 @@ This is my first website created using HTML, CSS and JavaScript.
 - Roll Number: 16
 ## Learning Outcome
 I learned how to create and publish a website using Git and GitHub.
+## Future Improvements
+- Add more web pages.
+- Improve website design.
